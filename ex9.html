@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+ <html>
+     <head>
+        <title>Meu JS</title>
+    </head> 
+    <body> 
+        <h1>Bem-vindo</h1>
+        <button id="botao"> me clica pfv</button>
+        <input id="inputbesta">
+        <p id="eudaora">bundinha</p>
+        <p id="shh"></p>
+        <section>
+    <h2>2. Mostrar texto digitado em tempo real</h2>
+
+    <input type="text" id="inputTexto" placeholder="Digite algo">
+
+    <p>
+      Você digitou:
+      <span id="resultado"></span>
+    </p>
+
+    <section>
+    <h2>3. Trocar borda ao passar o mouse</h2>
+
+    <img
+      id="imagem"
+      src=""
+      alt="Imagem exemplo"
+    >
+  </section>
+  </section>
+        <script>
+            document.getElementById("botao").addEventListener("click", function(){
+                document.getElementById("eudaora").textContent = "nao é bundinha mais naum";
+            })
+
+              let resultado = document.getElementById("resultado");
+
+            document.getElementById("inputTexto").addEventListener("input", function(e){
+                 resultado.textContent = e.target.value;
+            })    
+        </script>
+    </body> 
+</html> 
